@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Context"
+  short_description: "Preserve Claude Code system and user context assembly"
+  default_prompt: "Use this skill to modify claude-code context building without breaking git snapshots, CLAUDE.md loading, or prompt-context caching."

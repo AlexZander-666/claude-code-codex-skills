@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Runtime"
+  short_description: "Preserve Claude Code entrypoint and main-loop layering"
+  default_prompt: "Use this skill to keep claude-code changes aligned with the repository's entrypoint, QueryEngine, query loop, and provider architecture."

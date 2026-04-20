@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Agents"
+  short_description: "Preserve Claude Code subagent, task, and worktree behavior"
+  default_prompt: "Use this skill to work on claude-code subagents, task tools, background execution, and worktree isolation without flattening the repository's existing execution model."

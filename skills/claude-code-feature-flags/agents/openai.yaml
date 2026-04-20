@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Flags"
+  short_description: "Preserve Claude Code Bun feature-gating patterns"
+  default_prompt: "Use this skill to modify claude-code build-time feature flags without breaking bun:bundle dead code elimination or default feature registration."

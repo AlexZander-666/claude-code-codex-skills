@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Testing"
+  short_description: "Preserve Claude Code test placement, mocks, and typecheck rules"
+  default_prompt: "Use this skill to add or update claude-code tests in the repository's bun:test style and keep typecheck at zero errors."

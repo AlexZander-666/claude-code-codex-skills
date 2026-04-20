@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Index"
+  short_description: "Route Claude Code work to the right extracted skill"
+  default_prompt: "Use this skill to choose the correct Claude Code specific skill before editing or analyzing the claude-code repository."

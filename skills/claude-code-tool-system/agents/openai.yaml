@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Tools"
+  short_description: "Preserve Claude Code tool contracts and registry behavior"
+  default_prompt: "Use this skill to work on claude-code tool definitions, registration, filtering, assembly, and MCP tool integration."

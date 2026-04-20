@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Repo"
+  short_description: "Preserve Claude Code repository layout and contributor rules"
+  default_prompt: "Use this skill to keep claude-code changes aligned with AGENTS.md, CLAUDE.md, workspace layout, scripts, and contributor constraints."
